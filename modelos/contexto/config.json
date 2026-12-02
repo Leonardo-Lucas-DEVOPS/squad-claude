@@ -1,0 +1,16 @@
+{
+  "_leia": "O que o gancho de proteção e os comandos do squad-claude precisam saber deste projeto. Local, nunca versionar. As listas são expressões regulares.",
+  "protecao": {
+    "segredos": [],
+    "arquivos_de_config_secretos": [],
+    "dominios_proibidos": [],
+    "postgres_so_local": false,
+    "exigir_development": false,
+    "bloquear_push_main": true,
+    "remover_worktree": "o script de remover worktree deste projeto"
+  },
+  "lote": {
+    "ci": "",
+    "base": "main"
+  }
+}
